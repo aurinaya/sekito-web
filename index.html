@@ -2310,8 +2310,6 @@
   /* ---------- 18/11: la placa de S7 y los siete pecados ---------- */
   /* la placa: solo para quien estuvo. El S7 en Cleopatra, plateado, con un
      brillo que lo recorre cada tanto */
-  .placa-caja{ margin:14px 0 4px; text-align:center; align-self:center; }
-  .placa-caja[hidden]{ display:none; }
   /* sin caja: el S7 plateado, con un brillo que lo recorre y un resplandor bordo atrás */
   .placa{ display:inline-flex; align-items:baseline; gap:10px; padding:4px 10px; position:relative; isolation:isolate;
           text-shadow:none; vertical-align:middle; }
@@ -5730,7 +5728,6 @@ reveal();
       '<div class="ficha-cod">' + esc(d.sektario) + '</div>' +
       (d.nombre ? '<div class="ficha-nombre">' + esc(d.nombre) + '</div>' : '') +
       (marca ? '<div class="ficha-marca">' + marca + '</div>' : '') +
-      (d.estuvo_s7 ? '<div class="placa-caja">' + '<span class="placa"><span class="s7">S7</span><span class="f">14 · NOV</span></span>' + '</div>' : '') +
       '<div class="ficha-linea">' + (guia ? guia + '<br>' : '') + trajo +
         (d.desde ? '<br>en el sékito desde ' + mes(d.desde) : '') +
       '</div>' +
